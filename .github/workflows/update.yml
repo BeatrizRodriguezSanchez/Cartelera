@@ -2,8 +2,8 @@ name: Actualizar cartelera
 
 on:
   schedule:
-    - cron: "30 2 * * *"   # cada noche a las 02:30 UTC (03:30 o 04:30 en Valencia)
-  workflow_dispatch:        # permite lanzarlo a mano desde la pestaña Actions
+    - cron: "30 2 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
