@@ -24,6 +24,8 @@ jobs:
         run: |
           git config user.name "cartelera-bot"
           git config user.email "cartelera-bot@users.noreply.github.com"
-          git add data.json debug 2>/dev/null || true
+                   git add -f data.json
+          git add -f debug/ 2>/dev/null || true
+          git status --short
           git commit -m "Actualizar cartelera $(date -u +%F)" || echo "Sin cambios"
           git push
