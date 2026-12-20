@@ -82,7 +82,7 @@ def descubrir(sess):
             bloque = a.find_parent("li") or a
             texto = norm(bloque.get_text(" ", strip=True))
             for c in CINES:
-                if c["id"] not in encontrados and norm(c["match"]) in texto:
+                if c.get("match") and c["id"] not in encontrados and norm(c["match"]) in texto:
                     encontrados[c["id"]] = m.group(1)
     return encontrados
 
