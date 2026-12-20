@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cartelera de Valencia</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EDF2F4;--surf:#fff;--ink:#0E2238;--mut:#566879;--line:#C9D5DC;--acc:#0B6FB8;--accink:#fff;--hl:#F2B705;--hlink:#2b2000;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1620;--surf:#13222F;--ink:#E7EFF5;--mut:#9DB0C0;--line:#28394A;--acc:#5FB1F0;--accink:#06151f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B1620;--surf:#13222F;--ink:#E7EFF5;--mut:#9DB0C0;--line:#28394A;--acc:#5FB1F0;--accink:#06151f;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:920px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.05;margin:0 0 6px;letter-spacing:-.02em;font-weight:800}
+.note{margin:0 0 22px;color:var(--mut);font-size:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#days{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin:0 -2px 14px}
+#days button{flex:0 0 auto;min-width:66px;display:flex;flex-direction:column;align-items:center;padding:8px 6px 6px;background:var(--surf);border:1px solid var(--line);border-radius:10px}
+#days .w{font-size:13px;color:var(--mut)}
+#days .n{font-size:32px;line-height:1.05;font-weight:800;letter-spacing:-.03em}
+#days .m{font-size:12px;color:var(--mut);min-height:16px}
+#days button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+#days button[aria-pressed="true"] .w,#days button[aria-pressed="true"] .m{color:var(--bg);opacity:.8}
+.filters{display:grid;gap:10px;margin-bottom:22px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row>span{font-size:14px;color:var(--mut);min-width:64px}
+input[type=search]{font:inherit;width:100%;max-width:340px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surf);color:var(--ink)}
+.chip{padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:var(--surf);font-size:14px}
+.chip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+h2{font-size:22px;margin:0 0 2px;letter-spacing:-.01em}
+#count{margin:0 0 14px;color:var(--mut);font-size:14px}
+.film{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:14px 16px 6px;margin-bottom:12px}
+.fh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-bottom:6px}
+.fh h3{margin:0;font-size:20px;letter-spacing:-.01em}
+.fh span{font-size:14px;color:var(--mut)}
+.cin{display:grid;grid-template-columns:210px 1fr;gap:6px 14px;padding:10px 0;border-top:1px solid var(--line)}
+.cn{font-weight:600}
+.cn small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.pr{display:inline-block;margin-top:4px;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;margin-left:6px;font-size:11px;font-weight:600;padding:1px 6px;border-radius:4px;background:var(--hl);color:var(--hlink);vertical-align:1px}
+.times{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.times li{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-weight:600;font-variant-numeric:tabular-nums}
+.times small{font-size:11px;font-weight:600;padding:1px 5px;border-radius:4px;background:var(--hl);color:var(--hlink)}
+.empty{padding:28px 16px;border:1px dashed var(--line);border-radius:12px;text-align:center;color:var(--mut)}
+.empty button{margin-top:10px;padding:8px 16px;border-radius:10px;border:1px solid var(--ink);background:var(--ink);color:var(--bg)}
+#tarifas{margin-top:34px}
+#tarifas details{background:var(--surf);border:1px solid var(--line);border-radius:10px;margin-top:8px;padding:0 14px}
+#tarifas summary{cursor:pointer;padding:10px 0;font-weight:600;display:flex;justify-content:space-between;gap:12px}
+#tarifas summary span{font-weight:400;color:var(--mut);font-size:14px}
+#tarifas ul{margin:0 0 12px;padding-left:18px}
+#tarifas li{margin:3px 0}
+.legend{margin-top:14px;font-size:13px;color:var(--mut)}
+@media (max-width:560px){.cin{grid-template-columns:1fr}.row>span{min-width:100%}}
+</style>
+</head>
+<body>
+<main>
+<h1>Cartelera de Valencia</h1>
+<p class="note" id="upd">Cargando cartelera…</p>
+<nav id="days" aria-label="Elegir día"></nav>
+<section class="filters" aria-label="Filtros">
+<div class="row"><input id="q" type="search" placeholder="Buscar película" aria-label="Buscar película"></div>
+<div class="row"><span>Versión</span>
+<button class="chip" data-k="ver" data-v="all">Todas</button>
+<button class="chip" data-k="ver" data-v="Doblada">Doblada o en español</button>
+<button class="chip" data-k="ver" data-v="VOSE">VOSE</button></div>
+<div class="row"><span>Hora</span>
+<button class="chip" data-k="slot" data-v="all">Todo el día</button>
+<button class="chip" data-k="slot" data-v="m">Mañana</button>
+<button class="chip" data-k="slot" data-v="t">Tarde</button>
+<button class="chip" data-k="slot" data-v="n">Noche</button></div>
+<div class="row" id="fc"><span>Cine</span></div>
+</section>
+<h2 id="dayTitle"></h2>
+<p id="count"></p>
+<div id="list" aria-live="polite"></div>
+<section id="tarifas">
+<h2>Tarifas y descuentos</h2>
+<div id="tl"></div>
+<p class="legend">El precio es el de la entrada normal según el día elegido. El símbolo ≈ marca precios estimados. Los datos vienen de webs y comparativas públicas de distintas fechas y no tienen en cuenta festivos: confirma el precio en la taquilla o la web del cine.</p>
+</section>
+<p class="legend" id="miss"></p>
+<p class="legend">VOSE: versión original subtitulada. Mañana: antes de las 14:00. Tarde: de 14:00 a 19:59. Noche: desde las 20:00. Sesiones de Sensacine.</p>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const FIESTA='Fiesta del Cine: unos días al año, entrada a 3,50 € en los cines adheridos';
+const ABC=['Miércoles no festivo: día del espectador, con entrada muy reducida','Tarifa reducida todos los días: estudiantes, familia numerosa, desempleados, mayores de 60, menores de 18 y Carnet Jove','Menores de 3 años gratis si no ocupan butaca',FIESTA];
+/* Para cambiar precios o descuentos edita esta lista. p.lab = lunes a jueves, p.fin = viernes a domingo, p.esp = día del espectador (d: 0 domingo ... 6 sábado). [importe, 1 si es estimado] */
+const CINES=[
+{id:'park',n:'ABC Park',z:'Valencia',p:{lab:[7,1],fin:[8.5,0],esp:{d:3,v:[5.9,1]}},dc:ABC},
+{id:'turia',n:'ABC Turia',z:'Xirivella, Gran Turia',p:{lab:[7,1],fin:[8.5,1],esp:{d:3,v:[5.9,1]}},dc:ABC},
+{id:'yelmo',n:'Yelmocines',z:'Valencia, Mercado de Campanar',p:{lab:null,fin:null,esp:{d:3,v:null}},dc:['Miércoles: día del espectador, con precio reducido (importe por confirmar)',FIESTA]},
+{id:'lys',n:'Lys Valencia',z:'Valencia',p:{lab:null,fin:[9.5,0]},dc:['Tarifas reducidas para estudiantes, Carnet Jove, pensionistas y desempleados según información antigua: confirmar en taquilla',FIESTA]},
+{id:'aqua',n:'Aqua Ocine',z:'Valencia',p:{lab:[10.1,0],fin:null},dc:['Carnet universitario: 8,70 € de lunes a jueves no festivos','Suplementos: Atmos +1 €, 3D +2 €',FIESTA]},
+{id:'kin',n:'Kinépolis Valencia',z:'Paterna',p:{lab:[9,0],fin:[9.4,0],esp:{d:3,v:[8.2,0]}},dc:['Miércoles al Cine: 8,20 €','Descuentos para jóvenes, estudiantes y personas con diversidad funcional','Tarjeta Ahorro y Kinecheques','Entrada 3D: 10,50 € (lunes, martes y jueves), 9,70 € (miércoles) y 10,90 € (viernes a domingo, festivos y vísperas)',FIESTA]},
+{id:'mn4',n:'El MN4',z:'Valencia',p:{lab:[8,1],fin:[7.9,0],esp:{d:4,v:[7,1]}},dc:['Jueves: día del espectador, unos 7 €',FIESTA]},
+{id:'filmo',n:'La Filmoteca',z:'Valencia, Teatre Rialto',p:{lab:[2.5,0],fin:[2.5,0]},dc:['Entrada reducida de 1,50 €: jóvenes hasta 30 años, estudiantes, Carnet Jove, jubilados, parados y grupos de más de 10 personas','Abono de 10 sesiones: 20 €','Todas las películas en versión original subtitulada']}
+];
+const BYID=Object.fromEntries(CINES.map(c=>[c.id,c]));
+function price(c,d){
+const dow=d.getDay(),P=c.p;
+const k=(P.esp&&dow===P.esp.d)?'esp':(dow===0||dow===5||dow===6)?'fin':'lab';
+const e=k==='esp'?P.esp.v:P[k];
+const t=e?(e[1]?'≈ ':'')+e[0].toFixed(2).replace('.',',')+' €':(k==='esp'?'Precio reducido':'Consultar precio');
+return{k,t};
+}
+const mins=t=>{const[h,m]=t.split(':');return +h*60+ +m};
+const wd=new Intl.DateTimeFormat('es-ES',{weekday:'short'});
+const mo=new Intl.DateTimeFormat('es-ES',{month:'short'});
+const full=new Intl.DateTimeFormat('es-ES',{weekday:'long',day:'numeric',month:'long'});
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const isoOf=d=>d.toLocaleDateString('sv-SE');
+const S={day:0,cines:new Set(),ver:'all',slot:'all',q:''};
+let D=null,DAYS=[];
+
+$('#fc').insertAdjacentHTML('beforeend',`<button class="chip" data-k="cine" data-v="all">Todos</button>`+CINES.map(c=>`<button class="chip" data-k="cine" data-v="${c.id}">${c.n}</button>`).join(''));
+$('#tl').innerHTML=CINES.map(c=>`<details><summary>${c.n}<span>${c.z}</span></summary><ul>${c.dc.map(x=>`<li>${x}</li>`).join('')}</ul></details>`).join('');
+
+function sync(){
+document.querySelectorAll('button[data-k]').forEach(b=>{
+const k=b.dataset.k,v=b.dataset.v;let on=false;
+if(k==='reset')return;
+if(k==='day')on=+v===S.day;
+else if(k==='ver')on=S.ver===v;
+else if(k==='slot')on=S.slot===v;
+else if(k==='cine')on=v==='all'?S.cines.size===0:S.cines.has(v);
+b.setAttribute('aria-pressed',on);
+});
+}
+function slotOk(t){
+if(S.slot==='all')return true;
+const m=mins(t);
+return S.slot==='m'?m<840:S.slot==='t'?(m>=840&&m<1200):m>=1200;
+}
+function render(){
+sync();
+const d=DAYS[S.day],key=D.days[S.day];
+const real=isoOf(new Date());
+const pre=key===real?'Hoy, ':'';
+$('#dayTitle').textContent=pre+(pre?full.format(d):cap(full.format(d)));
+const now=new Date(),nowM=now.getHours()*60+now.getMinutes();
+const q=S.q.trim().toLowerCase();
+const day=(D.sessions&&D.sessions[key])||{};
+const byFilm={};
+CINES.forEach(c=>{
+if(S.cines.size&&!S.cines.has(c.id))return;
+const films=day[c.id]||{};
+Object.keys(films).forEach(t=>{
+if(q&&!t.toLowerCase().includes(q))return;
+const ss=films[t].map(x=>({t:x[0],v:x[1]})).filter(s=>(key!==real||mins(s.t)>nowM)&&(S.ver==='all'||s.v===S.ver)&&slotOk(s.t));
+if(ss.length)(byFilm[t]=byFilm[t]||[]).push({c,ss});
+});
+});
+const titles=Object.keys(byFilm).sort((a,b)=>byFilm[b].reduce((n,x)=>n+x.ss.length,0)-byFilm[a].reduce((n,x)=>n+x.ss.length,0));
+let ns=0,html='';
+titles.forEach(t=>{
+const g=D.films&&D.films[t]&&D.films[t].g;
+const rows=byFilm[t].map(({c,ss})=>{
+ns+=ss.length;
+const p=price(c,d);
+return `<div class="cin"><div class="cn">${c.n}<small>${c.z}</small><span class="pr">${p.t}</span>${p.k==='esp'?'<span class="tag">Día del espectador</span>':''}</div><ul class="times">${ss.map(s=>`<li>${s.t}${s.v==='VOSE'?'<small>VOSE</small>':''}</li>`).join('')}</ul></div>`;
+}).join('');
+html+=`<article class="film"><div class="fh"><h3>${esc(t)}</h3>${g?`<span>${esc(g)}</span>`:''}</div>${rows}</article>`;
+});
+$('#count').textContent=titles.length?`${titles.length} ${titles.length===1?'película':'películas'} y ${ns} ${ns===1?'sesión':'sesiones'}`:'';
+$('#list').innerHTML=html||`<div class="empty">No hay sesiones con estos filtros. Prueba con otra hora, otra versión u otro día.<br><button data-k="reset">Quitar filtros</button></div>`;
+}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function fail(msg){$('#upd').textContent=msg;$('#list').innerHTML='';$('#days').innerHTML=''}
+async function init(){
+try{const r=await fetch('data.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;D=await r.json()}
+catch(e){return fail('No se han podido cargar las sesiones (data.json). Abre la página desde su enlace de GitHub Pages, no desde el archivo.')}
+if(!D.days||!D.days.length)return fail('Todavía no hay sesiones. Lanza la acción Actualizar cartelera en GitHub y recarga.');
+DAYS=D.days.map(s=>{const[y,m,d]=s.split('-');return new Date(+y,+m-1,+d)});
+const g=new Date(D.generated);
+$('#upd').textContent='Sesiones actualizadas el '+new Intl.DateTimeFormat('es-ES',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}).format(g)+'.';
+$('#days').innerHTML=DAYS.map((d,i)=>`<button data-k="day" data-v="${i}"><span class="w">${wd.format(d).replace('.','')}</span><span class="n">${d.getDate()}</span><span class="m">${(i===0||d.getDate()===1)?mo.format(d).replace('.',''):''}</span></button>`).join('');
+const sin=(D.cinemas||[]).filter(c=>!c.n).map(c=>BYID[c.id]&&BYID[c.id].n).filter(Boolean);
+if(sin.length)$('#miss').textContent='Sin sesiones en la fuente: '+sin.join(', ')+'. Consúltalas en la web del cine.';
+render();
+}
+document.addEventListener('click',e=>{
+const b=e.target.closest('button[data-k]');if(!b||!D)return;
+const k=b.dataset.k,v=b.dataset.v;
+if(k==='day')S.day=+v;
+else if(k==='ver')S.ver=v;
+else if(k==='slot')S.slot=v;
+else if(k==='cine'){if(v==='all')S.cines.clear();else S.cines.has(v)?S.cines.delete(v):S.cines.add(v)}
+else if(k==='reset'){S.cines.clear();S.ver='all';S.slot='all';S.q='';$('#q').value=''}
+render();
+});
+$('#q').addEventListener('input',e=>{S.q=e.target.value;if(D)render()});
+init();
+</script>
+</body>
+</html>
