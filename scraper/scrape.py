@@ -29,14 +29,15 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; cartelera-personal/1.0)",
 # "match": texto que debe aparecer en el nombre del cine en Sensacine (sin acentos, en minúsculas).
 # "sensacine_id": opcional, para fijar el cine si la búsqueda por nombre falla (ej. "E0454").
 CINES = [
-    {"id": "park",  "match": "abc park"},
-    {"id": "turia", "match": "abc gran turia"},
-    {"id": "yelmo", "match": "yelmo mercado de campanar"},
-    {"id": "lys",   "match": "cines lys"},
-    {"id": "aqua",  "match": "ocine premium aqua"},
+    {"id": "park",  "match": "abc park", "sensacine_id": "E0040"},
+    {"id": "turia", "match": "abc gran turia", "sensacine_id": "E0037"},
+    {"id": "yelmo", "match": "yelmo mercado de campanar", "sensacine_id": "E0773"},
+    {"id": "lys",   "match": "cines lys", "sensacine_id": "E0187"},
+    {"id": "aqua",  "match": "ocine premium aqua", "sensacine_id": "E0474"},
     {"id": "kin",   "match": "kinepolis valencia", "sensacine_id": "E0454"},
-    {"id": "mn4",   "match": "mn4"},
-    {"id": "filmo", "match": "filmoteca"},
+    {"id": "mn4",   "match": "mn4", "sensacine_id": "E0287"},
+    {"id": "filmo", "fuente": "ivc"},   # La Filmoteca no está en Sensacine: se lee de la web del IVC
+    {"id": "star",  "match": "autocine star", "sensacine_id": "E0104"},
 ]
 
 MESES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7,
@@ -156,6 +157,48 @@ def dia_html(sess, sid, fecha):
     return parse_html(r.text, fecha), r.text
 
 
+IVC_URL = "https://ivc.gva.es/es/audiovisuales/programacion/programacion-dias?filtro=sede-1"
+MESES_CORTOS = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6,
+                "jul": 7, "ago": 8, "sep": 9, "oct": 10, "nov": 11, "dic": 12}
+RE_SESION = re.compile(r"(\d{1,2})\s*(ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic)\s*"
+                       r"(?:lun|mar|mié|jue|vie|sáb|dom)\s*(\d{1,2}):(\d{2})\s*h", re.I)
+
+
+def parse_filmoteca(html, hoy, dias):
+    """Lee la programación por días del IVC. Devuelve {fecha: {titulo: {(hora, version)}}} (solo València)."""
+    soup = BeautifulSoup(html, "html.parser")
+    titulos = []
+    for a in soup.select("h2 a[href*='/pelicula-'], h2 a[href*='/programa-']"):
+        t = a.get_text(" ", strip=True)
+        if t and t not in titulos:
+            titulos.append(t)
+    texto = re.sub(r"\s+", " ", soup.get_text(" "))
+    marcas = list(RE_SESION.finditer(texto))
+    res = {}
+    for i, m in enumerate(marcas):
+        fin = marcas[i + 1].start() if i + 1 < len(marcas) else len(texto)
+        bloque = texto[m.end():fin]
+        if not re.search(r"Val[eè]ncia\s*-\s*Edificio Rialto", bloque):
+            continue
+        cand = sorted((bloque.find(t), -len(t), t) for t in titulos if t in bloque)
+        if not cand:
+            continue
+        titulo = cand[0][2]
+        try:
+            d = dt.date(hoy.year, MESES_CORTOS[m.group(2).lower()], int(m.group(1)))
+            if d < hoy.date() - dt.timedelta(days=60):
+                d = d.replace(year=hoy.year + 1)
+        except ValueError:
+            continue
+        fecha = d.isoformat()
+        if fecha not in dias:
+            continue
+        version = "VOSE" if re.search(r"\bV\.?O\.?S", bloque.upper()) else "Doblada"
+        hora = f"{int(m.group(3)):02d}:{m.group(4)}"
+        res.setdefault(fecha, {}).setdefault(titulo.capitalize(), set()).add((hora, version))
+    return res
+
+
 ESTRATEGIAS = {"json": dia_json, "html": dia_html}
 
 
@@ -169,6 +212,21 @@ def main():
     sesiones = {d: {} for d in dias}
     pelis, informe, total = {}, [], 0
     for c in CINES:
+        if c.get("fuente") == "ivc":
+            log(f"- {c['id']} (IVC)")
+            r = get(sess, IVC_URL)
+            por_dia = parse_filmoteca(r.text, hoy, dias) if r is not None and r.ok else {}
+            n_cine = 0
+            for fecha, pelis_dia in por_dia.items():
+                sesiones[fecha][c["id"]] = {t: sorted(v) for t, v in pelis_dia.items()}
+                n_cine += sum(len(v) for v in pelis_dia.values())
+            log(f"   {n_cine} sesiones")
+            if n_cine == 0 and r is not None:
+                DEBUG.mkdir(exist_ok=True)
+                (DEBUG / f"{c['id']}.txt").write_text(r.text[:200000], encoding="utf-8")
+            informe.append({"id": c["id"], "sid": "ivc", "n": n_cine})
+            total += n_cine
+            continue
         sid = c.get("sensacine_id") or ids.get(c["id"])
         if not sid:
             log(f"- {c['id']}: no encontrado en Sensacine")
@@ -204,6 +262,11 @@ def main():
               "films": pelis, "sessions": sesiones}
     OUT.write_text(json.dumps(salida, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     log(f"Listo: {total} sesiones guardadas en {OUT.name}")
+
+
+if __name__ == "__main__":
+    main()
+
 
 
 if __name__ == "__main__":
