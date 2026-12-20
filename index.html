@@ -90,22 +90,23 @@ const FIESTA='Fiesta del Cine: unos días al año, entrada a 3,50 € en los cin
 const ABC=['Miércoles no festivo: día del espectador, con entrada muy reducida','Tarifa reducida todos los días: estudiantes, familia numerosa, desempleados, mayores de 60, menores de 18 y Carnet Jove','Menores de 3 años gratis si no ocupan butaca',FIESTA];
 /* Para cambiar precios o descuentos edita esta lista. p.lab = lunes a jueves, p.fin = viernes a domingo, p.esp = día del espectador (d: 0 domingo ... 6 sábado). [importe, 1 si es estimado] */
 const CINES=[
-{id:'park',n:'ABC Park',z:'Valencia',p:{lab:[7,1],fin:[8.5,0],esp:{d:3,v:[5.9,1]}},dc:ABC},
-{id:'turia',n:'ABC Turia',z:'Xirivella, Gran Turia',p:{lab:[7,1],fin:[8.5,1],esp:{d:3,v:[5.9,1]}},dc:ABC},
-{id:'yelmo',n:'Yelmocines',z:'Valencia, Mercado de Campanar',p:{lab:null,fin:null,esp:{d:3,v:null}},dc:['Miércoles: día del espectador, con precio reducido (importe por confirmar)',FIESTA]},
-{id:'lys',n:'Lys Valencia',z:'Valencia',p:{lab:null,fin:[9.5,0]},dc:['Tarifas reducidas para estudiantes, Carnet Jove, pensionistas y desempleados según información antigua: confirmar en taquilla',FIESTA]},
+{id:'park',n:'ABC Park',z:'Valencia',p:{lab:[7.5,1],fin:[8.5,1],esp:{d:3,v:[6.7,1]}},dc:[...ABC,'Tarjeta ABC: 4 € los jueves no festivos (dato antiguo)']},
+{id:'turia',n:'ABC Turia',z:'Xirivella, Gran Turia',p:{lab:[7.5,1],fin:[8.5,1],esp:{d:3,v:[6.7,1]}},dc:ABC},
+{id:'yelmo',n:'Yelmocines',z:'Valencia, Mercado de Campanar',p:{lab:[8.6,1],fin:[8.6,1],esp:{d:3,v:null}},dc:['Miércoles: día del espectador, con precio reducido (importe por confirmar)','Entrada 3D: +2,50 €',FIESTA]},
+{id:'lys',n:'Lys Valencia',z:'Valencia',p:{lab:[9.5,1],fin:[9.5,1],esp:{d:3,v:[5.5,1]}},dc:['Miércoles: día del espectador, unos 5,50 €','Tarifas reducidas para estudiantes, Carnet Jove, pensionistas y desempleados según información antigua: confirmar en taquilla',FIESTA]},
 {id:'aqua',n:'Aqua Ocine',z:'Valencia',p:{lab:[10.1,0],fin:null},dc:['Carnet universitario: 8,70 € de lunes a jueves no festivos','Suplementos: Atmos +1 €, 3D +2 €',FIESTA]},
 {id:'kin',n:'Kinépolis Valencia',z:'Paterna',p:{lab:[9,0],fin:[9.4,0],esp:{d:3,v:[8.2,0]}},dc:['Miércoles al Cine: 8,20 €','Descuentos para jóvenes, estudiantes y personas con diversidad funcional','Tarjeta Ahorro y Kinecheques','Entrada 3D: 10,50 € (lunes, martes y jueves), 9,70 € (miércoles) y 10,90 € (viernes a domingo, festivos y vísperas)',FIESTA]},
 {id:'mn4',n:'El MN4',z:'Valencia',p:{lab:[8,1],fin:[7.9,0],esp:{d:4,v:[7,1]}},dc:['Jueves: día del espectador, unos 7 €',FIESTA]},
+{id:'star',n:'Autocine Star',z:'Valencia, El Saler',u:' por persona',p:{lab:[6,0],fin:[8,0],dow:{0:[6,0]}},dc:['Además se paga por vehículo: 5 € (1 € los domingos con compra online)','Precios online: en taquilla suben 2 € por persona','Menores de 3 años gratis']},
 {id:'filmo',n:'La Filmoteca',z:'Valencia, Teatre Rialto',p:{lab:[2.5,0],fin:[2.5,0]},dc:['Entrada reducida de 1,50 €: jóvenes hasta 30 años, estudiantes, Carnet Jove, jubilados, parados y grupos de más de 10 personas','Abono de 10 sesiones: 20 €','Todas las películas en versión original subtitulada']}
 ];
 const BYID=Object.fromEntries(CINES.map(c=>[c.id,c]));
 function price(c,d){
 const dow=d.getDay(),P=c.p;
 const k=(P.esp&&dow===P.esp.d)?'esp':(dow===0||dow===5||dow===6)?'fin':'lab';
-const e=k==='esp'?P.esp.v:P[k];
+const e=k==='esp'?P.esp.v:(P.dow&&P.dow[dow])||P[k];
 const t=e?(e[1]?'≈ ':'')+e[0].toFixed(2).replace('.',',')+' €':(k==='esp'?'Precio reducido':'Consultar precio');
-return{k,t};
+return{k,t:e?t+(c.u||''):t};
 }
 const mins=t=>{const[h,m]=t.split(':');return +h*60+ +m};
 const wd=new Intl.DateTimeFormat('es-ES',{weekday:'short'});
