@@ -142,7 +142,7 @@
                                                 
 
                                     <div id="header-userspace-nav" class="header-userspace-nav">
-                        <span class="ACrLy9ACrtaS5zZW5zYWNpbmUuY29tL2NvbmV4aW9uLz9yZXR1cm5Vcmw9aHR0cHM6Ly93d3cuc2Vuc2FjaW5lLmNvbS9jaW5lcy9jaW5lL0UwMTA0Lz9kYXRlJTNEMjAyNy0wMS0xMw== header-nav-userspace-upper-link header-additional-icon-link header-additional-icon-link-profil" id="header-nav-userspace-upper-link" target="_self" rel="nooponer" data-jan="{&quot;eventAction&quot;:&quot;click&quot;,&quot;eventName&quot;:&quot;internal&quot;,&quot;position_name&quot;:&quot;header_account_button&quot;}">
+                        <span class="ACrLy9ACrtaS5zZW5zYWNpbmUuY29tL2NvbmV4aW9uLz9yZXR1cm5Vcmw9aHR0cHM6Ly93d3cuc2Vuc2FjaW5lLmNvbS9jaW5lcy9jaW5lL0UwMTA0Lz9kYXRlJTNEMjAyNy0wMS0xNA== header-nav-userspace-upper-link header-additional-icon-link header-additional-icon-link-profil" id="header-nav-userspace-upper-link" target="_self" rel="nooponer" data-jan="{&quot;eventAction&quot;:&quot;click&quot;,&quot;eventName&quot;:&quot;internal&quot;,&quot;position_name&quot;:&quot;header_account_button&quot;}">
                             <div class="header-additional-icon">
                                 <img class="avatar js-myaccount-avatar" width="24" height="24" />
                                 <i class="ui-icons icon-profil">profil</i>
@@ -450,8 +450,8 @@
         data-theater="{&quot;internalId&quot;:&quot;E0104&quot;,&quot;location&quot;:{&quot;city&quot;:&quot;Valencia&quot;,&quot;region&quot;:null,&quot;zip&quot;:&quot;46012&quot;},&quot;name&quot;:&quot;Autocine Star&quot;}"
         data-theater-has-booking="false"
         data-showtimes-dates="[]"
-        data-roller-dates="[&quot;2026-12-31&quot;,&quot;2027-01-01&quot;,&quot;2027-01-02&quot;,&quot;2027-01-03&quot;,&quot;2027-01-04&quot;,&quot;2027-01-05&quot;,&quot;2027-01-06&quot;,&quot;2027-01-07&quot;,&quot;2027-01-08&quot;,&quot;2027-01-09&quot;,&quot;2027-01-10&quot;,&quot;2027-01-11&quot;,&quot;2027-01-12&quot;,&quot;2027-01-13&quot;,&quot;2027-01-14&quot;,&quot;2027-01-15&quot;,&quot;2027-01-16&quot;,&quot;2027-01-17&quot;,&quot;2027-01-18&quot;,&quot;2027-01-19&quot;,&quot;2027-01-20&quot;,&quot;2027-01-21&quot;,&quot;2027-01-22&quot;,&quot;2027-01-23&quot;,&quot;2027-01-24&quot;,&quot;2027-01-25&quot;,&quot;2027-01-26&quot;,&quot;2027-01-27&quot;]"
-        data-selected-date="2026-12-31"
+        data-roller-dates="[&quot;2027-01-01&quot;,&quot;2027-01-02&quot;,&quot;2027-01-03&quot;,&quot;2027-01-04&quot;,&quot;2027-01-05&quot;,&quot;2027-01-06&quot;,&quot;2027-01-07&quot;,&quot;2027-01-08&quot;,&quot;2027-01-09&quot;,&quot;2027-01-10&quot;,&quot;2027-01-11&quot;,&quot;2027-01-12&quot;,&quot;2027-01-13&quot;,&quot;2027-01-14&quot;,&quot;2027-01-15&quot;,&quot;2027-01-16&quot;,&quot;2027-01-17&quot;,&quot;2027-01-18&quot;,&quot;2027-01-19&quot;,&quot;2027-01-20&quot;,&quot;2027-01-21&quot;,&quot;2027-01-22&quot;,&quot;2027-01-23&quot;,&quot;2027-01-24&quot;,&quot;2027-01-25&quot;,&quot;2027-01-26&quot;,&quot;2027-01-27&quot;,&quot;2027-01-28&quot;]"
+        data-selected-date="2027-01-01"
         data-current-page-number="1"
         data-showtimes-filters="[{&quot;__typename&quot;:&quot;Facets&quot;,&quot;name&quot;:&quot;showtimes.projection&quot;,&quot;values&quot;:[]},{&quot;__typename&quot;:&quot;Facets&quot;,&quot;name&quot;:&quot;showtimes.experience&quot;,&quot;values&quot;:[]},{&quot;__typename&quot;:&quot;Facets&quot;,&quot;name&quot;:&quot;showtimes.comfort&quot;,&quot;values&quot;:[]},{&quot;__typename&quot;:&quot;Facets&quot;,&quot;name&quot;:&quot;showtimes.version_detail&quot;,&quot;values&quot;:[]},{&quot;__typename&quot;:&quot;Facets&quot;,&quot;name&quot;:&quot;showtimes.picture&quot;,&quot;values&quot;:[]},{&quot;__typename&quot;:&quot;Facets&quot;,&quot;name&quot;:&quot;showtimes.sound&quot;,&quot;values&quot;:[]},{&quot;__typename&quot;:&quot;Facets&quot;,&quot;name&quot;:&quot;showtimes.service&quot;,&quot;values&quot;:[]}]"
         data-enable-persons-movie-card=true
@@ -563,7 +563,8 @@
 <ul class="list-entity ">
     
                                                 
-                                                                            
+                                                        
+                    
                     
             <li class="list-entity-item list-entity-item-first cf">
                 
@@ -577,15 +578,12 @@
         
         <figure class="thumbnail ">
                 
-                <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDMxMzYyL3RyYWlsZXItMjA2NDYwMjcv thumbnail-container thumbnail-link" title="Perfectos conocidos">
+                <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDE0MjI0Lw== thumbnail-container thumbnail-link" title="Painter">
         
         
-                    <img class="thumbnail-img img-ratio-3-4" src="https://es.web.img3.acsta.net/c_120_160/img/fa/a9/faa947f33c0c43bf71910616c0060001.jpg" loading="lazy" alt="imagen del vídeo Perfectos conocidos" width="120" height="160" />
+                    <img class="thumbnail-img img-ratio-3-4" src="https://es.web.img3.acsta.net/c_120_160/img/d4/25/d425eda8275535c0df840c243ac4e2b9.jpg" loading="lazy" alt="imagen del vídeo Painter" width="120" height="160" />
         
-            <span class="ico-play-wrapper">
-    <span class="icon icon-play-arrow"></span>
-</span>
-
+            
 
         
             
@@ -597,34 +595,24 @@
 
                 <div class="meta">
                             <div class="meta-title">
-            <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDMxMzYyLw== list-entity-title-link"> Perfectos conocidos </span>
+            <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDE0MjI0Lw== list-entity-title-link"> Painter </span>
         </div>
 
         <div class="meta-body">
             
                             <p class="from">Director
-                                                                    Javier Fesser                                    </p>
+                                                                    Garrett Warren                                    </p>
             
             
                             <p class="with">Con
-                                                                    Ernesto Alterio,                                                                     Juana Acosta                                    </p>
+                                                                    Amber Midthunder,                                                                     Walton Goggins                                    </p>
             
-                            <p class="genre"> Película - Comedia dramática </p>
+                            <p class="genre"> Película - Acción </p>
                     </div>
 
-                    <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDMxMzYyL3RyYWlsZXItMjA2NDYwMjcv"> Tráiler </span>
                                 </div>
             </li>
             
-                                                
-                                                        
-                    
-                    
-                <li class="list-entity-item">
-                            <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDE0MjI0Lw== top-item-link"> Painter </span>
-                        </li>
-
-                        
                                                 
                                                         
                     
@@ -638,23 +626,7 @@
                                                                             
                     
                 <li class="list-entity-item">
-                            <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDA0NTA3Lw== top-item-link"> Angry Birds 3: La película </span>
-                        </li>
-
-                        
-                                                
-                                                                            
-                    
-                <li class="list-entity-item">
                             <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDAyNjc4Lw== top-item-link"> Yo soy Rocky </span>
-                        </li>
-
-                        
-                                                
-                                                                            
-                    
-                <li class="list-entity-item">
-                            <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDU0MjQ4Lw== top-item-link"> Vaya tropa </span>
                         </li>
 
                         
@@ -679,6 +651,14 @@
                                                                             
                     
                 <li class="list-entity-item">
+                            <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDE4NzE1Lw== top-item-link"> Licántropo </span>
+                        </li>
+
+                        
+                                                
+                                                                            
+                    
+                <li class="list-entity-item">
                             <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0zMTM3NzAv top-item-link"> El Señor de los Anillos: La caza de Gollum </span>
                         </li>
 
@@ -687,7 +667,24 @@
                                                                             
                     
                 <li class="list-entity-item">
-                            <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDE4NzE1Lw== top-item-link"> Licántropo </span>
+                            <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0yMjMxMTAv top-item-link"> The Legend Of Zelda </span>
+                        </li>
+
+                        
+                                                
+                                                                            
+                    
+                <li class="list-entity-item">
+                            <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDE0MDkzLw== top-item-link"> Entrega al límite </span>
+                        </li>
+
+                        
+                                                
+                                                        
+                    
+                    
+                <li class="list-entity-item">
+                            <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDI0MTUzLw== top-item-link"> Culpa nuestra: Londres </span>
                         </li>
 
                         </ul>
@@ -742,10 +739,10 @@
         
         <figure class="thumbnail ">
                         <div class="thumbnail-layer">
-            <div class="layer-link-holder"><span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDMxMzYyL3RyYWlsZXItMjA2NDYwMjcv layer-link">Perfectos conocidos Teaser</span></div>
+            <div class="layer-link-holder"><span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDMxMzYyL3RyYWlsZXItMjA2NDkwMTIv layer-link">Perfectos conocidos Teaser</span></div>
         </div>
         
-                <a class="thumbnail-container thumbnail-link" href="/peliculas/pelicula-1000031362/trailer-20646027/" title=""   data-jan='{&quot;brand_campaign_id&quot;:13756,&quot;brand_campaign_name&quot;:&quot;perfectos_conocidos_movie_impact&quot;,&quot;brand_campaign_position&quot;:&quot;mainvideo&quot;,&quot;brand_campaign_position_type&quot;:&quot;video_anchor&quot;,&quot;brand_campaign_type&quot;:&quot;emergence&quot;,&quot;eventName&quot;:&quot;emergence&quot;,&quot;movie_entity&quot;:&quot;1000031362|perfectos_conocidos&quot;,&quot;eventAction&quot;:[&quot;load&quot;,&quot;click&quot;],&quot;eventSuffix&quot;:&quot;impression&quot;}'>
+                <a class="thumbnail-container thumbnail-link" href="/peliculas/pelicula-1000031362/trailer-20649012/" title=""   data-jan='{&quot;brand_campaign_id&quot;:13756,&quot;brand_campaign_name&quot;:&quot;perfectos_conocidos_movie_impact&quot;,&quot;brand_campaign_position&quot;:&quot;mainvideo&quot;,&quot;brand_campaign_position_type&quot;:&quot;video_anchor&quot;,&quot;brand_campaign_type&quot;:&quot;emergence&quot;,&quot;eventName&quot;:&quot;emergence&quot;,&quot;movie_entity&quot;:&quot;1000031362|perfectos_conocidos&quot;,&quot;eventAction&quot;:[&quot;load&quot;,&quot;click&quot;],&quot;eventSuffix&quot;:&quot;impression&quot;}'>
         
         
                     <img class="thumbnail-img img-ratio-3-4" src="https://es.web.img2.acsta.net/c_215_286/img/fa/a9/faa947f33c0c43bf71910616c0060001.jpg" loading="lazy" alt="imagen de Perfectos conocidos Teaser" width="215" height="286" />
@@ -865,13 +862,13 @@
         
         <figure class="thumbnail ">
                         <div class="thumbnail-layer">
-            <div class="layer-link-holder"><span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDI0ODEwL3RyYWlsZXItMjA2NDA4OTIv layer-link">La bola negra Tráiler</span></div>
+            <div class="layer-link-holder"><span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDE1NzM5L3RyYWlsZXItMjA2NDIyMjAv layer-link">Verity. La sombra de un engaño Tráiler</span></div>
         </div>
         
-                <a class="thumbnail-container thumbnail-link" href="/peliculas/pelicula-1000024810/trailer-20640892/" title=""   >
+                <a class="thumbnail-container thumbnail-link" href="/peliculas/pelicula-1000015739/trailer-20642220/" title=""   >
         
         
-                    <img class="thumbnail-img img-ratio-3-4" src="https://es.web.img3.acsta.net/c_215_286/img/50/36/503680a28350a667b4b542fc43e21fce.jpg" loading="lazy" alt="imagen de La bola negra Tráiler" width="215" height="286" />
+                    <img class="thumbnail-img img-ratio-3-4" src="https://es.web.img3.acsta.net/c_215_286/img/83/dd/83dd20e842335c1d3f44521e65a3fbe0.jpg" loading="lazy" alt="imagen de Verity. La sombra de un engaño Tráiler" width="215" height="286" />
         
             <span class="ico-play-wrapper">
     <span class="icon icon-play-arrow"></span>
@@ -947,13 +944,13 @@
         
         <figure class="thumbnail ">
                         <div class="thumbnail-layer">
-            <div class="layer-link-holder"><span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS01OTE5NC90cmFpbGVyLTE5NTAxMTk3Lw== layer-link">Kickboxer Tráiler VO</span></div>
+            <div class="layer-link-holder"><span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDI0ODEwL3RyYWlsZXItMjA2NDA4OTIv layer-link">La bola negra Tráiler</span></div>
         </div>
         
-                <a class="thumbnail-container thumbnail-link" href="/peliculas/pelicula-59194/trailer-19501197/" title=""   >
+                <a class="thumbnail-container thumbnail-link" href="/peliculas/pelicula-1000024810/trailer-20640892/" title=""   >
         
         
-                    <img class="thumbnail-img img-ratio-3-4" src="https://es.web.img3.acsta.net/c_215_286/medias/nmedia/18/68/01/98/20420834.jpg" loading="lazy" alt="imagen de Kickboxer Tráiler VO" width="215" height="286" />
+                    <img class="thumbnail-img img-ratio-3-4" src="https://es.web.img3.acsta.net/c_215_286/img/50/36/503680a28350a667b4b542fc43e21fce.jpg" loading="lazy" alt="imagen de La bola negra Tráiler" width="215" height="286" />
         
             <span class="ico-play-wrapper">
     <span class="icon icon-play-arrow"></span>
@@ -1011,7 +1008,7 @@
     
                 
     <div id="banner-emergence" class="banner-emergence bottom-bar-lift" data-tracking="{&quot;jan&quot;:{&quot;brand_campaign_id&quot;:13756,&quot;brand_campaign_name&quot;:&quot;perfectos_conocidos_movie_impact&quot;,&quot;brand_campaign_position&quot;:&quot;mobilebottombanner&quot;,&quot;brand_campaign_position_type&quot;:&quot;video_anchor&quot;,&quot;brand_campaign_type&quot;:&quot;emergence&quot;,&quot;eventName&quot;:&quot;emergence&quot;,&quot;movie_entity&quot;:&quot;1000031362|perfectos_conocidos&quot;}}">
-        <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDMxMzYyL3RyYWlsZXItMjA2NDYwMjcv banner-emergence-link cf" id="banner-emergence-link" title="Perfectos conocidos">
+        <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDMxMzYyL3RyYWlsZXItMjA2NDkwMTIv banner-emergence-link cf" id="banner-emergence-link" title="Perfectos conocidos">
             <div class="banner-emergence-thumb">
                 
         
@@ -1027,7 +1024,7 @@
                 <div class="thumbnail-container">
         
         
-                    <img class="thumbnail-img" src="https://es.web.img3.acsta.net/c_128_72/img/27/de/27dea4f3b4902553d09374adab69ce04.jpg" alt="Perfectos conocidos" width="128" height="72" />
+                    <img class="thumbnail-img" src="https://es.web.img3.acsta.net/c_128_72/img/c0/98/c098f108b8b99c9a80a5e91ce2fa84b4.png" alt="Perfectos conocidos" width="128" height="72" />
         
             <span class="ico-play-wrapper">
     <span class="icon icon-play-arrow"></span>
@@ -1044,7 +1041,7 @@
             </div>
             <div class="banner-emergence-txt">
                 <div class="title">Perfectos conocidos</div>
-                <div class="subtitle">Pronto en cines</div>
+                <div class="subtitle">¡Ya se ha estrenado!</div>
             </div>
         </span>
         <div id="banner-emergence-close" class="banner-emergence-close icon icon-cross">
@@ -1065,7 +1062,7 @@
         
                                 
                 
-        <div id="player-emergence" class="player-emergence" data-player="{&quot;namePartner&quot;:&quot;ac_footer&quot;,&quot;booster&quot;:&quot;playerFooter&quot;,&quot;displayContext&quot;:&quot;theater_showtimes&quot;,&quot;idMedia&quot;:20646027,&quot;idMovie&quot;:1000031362,&quot;player_position&quot;:&quot;playerfooter&quot;,&quot;title&quot;:&quot;Perfectos conocidos&quot;,&quot;subtitle&quot;:&quot;&#039;Perfectos conocidos&#039; se estrena en cines el 1 de enero&quot;,&quot;entityType&quot;:&quot;movie&quot;,&quot;entityId&quot;:1000031362,&quot;player_dm_id&quot;:&quot;x94en&quot;,&quot;tracking&quot;:{&quot;jan&quot;:{&quot;brand_campaign_id&quot;:13756,&quot;brand_campaign_name&quot;:&quot;perfectos_conocidos_movie_impact&quot;,&quot;brand_campaign_position&quot;:&quot;playerfooter&quot;,&quot;brand_campaign_position_type&quot;:&quot;player_footer&quot;,&quot;brand_campaign_type&quot;:&quot;emergence&quot;,&quot;eventName&quot;:&quot;emergence&quot;,&quot;movie_entity&quot;:&quot;1000031362|perfectos_conocidos&quot;}}}">
+        <div id="player-emergence" class="player-emergence" data-player="{&quot;namePartner&quot;:&quot;ac_footer&quot;,&quot;booster&quot;:&quot;playerFooter&quot;,&quot;displayContext&quot;:&quot;theater_showtimes&quot;,&quot;idMedia&quot;:20649012,&quot;idMovie&quot;:1000031362,&quot;player_position&quot;:&quot;playerfooter&quot;,&quot;title&quot;:&quot;Perfectos conocidos&quot;,&quot;subtitle&quot;:&quot;&#039;Perfectos conocidos&#039; ya est\u00e1 en cines&quot;,&quot;entityType&quot;:&quot;movie&quot;,&quot;entityId&quot;:1000031362,&quot;player_dm_id&quot;:&quot;x94en&quot;,&quot;tracking&quot;:{&quot;jan&quot;:{&quot;brand_campaign_id&quot;:13756,&quot;brand_campaign_name&quot;:&quot;perfectos_conocidos_movie_impact&quot;,&quot;brand_campaign_position&quot;:&quot;playerfooter&quot;,&quot;brand_campaign_position_type&quot;:&quot;player_footer&quot;,&quot;brand_campaign_type&quot;:&quot;emergence&quot;,&quot;eventName&quot;:&quot;emergence&quot;,&quot;movie_entity&quot;:&quot;1000031362|perfectos_conocidos&quot;}}}">
         </div>
         
             <div id="dfp-footer" class="js-footer ad-footer ad-item"></div>
@@ -1115,7 +1112,7 @@
                 >
                     </div>
         <p class="footer-copyright">
-             - 2026 <br> Webedia - 
+             - 2027 <br> Webedia - 
         </p>
     </div>
 </footer>
@@ -1206,4 +1203,4 @@
     
     <script type="text/javascript">(function (win) {
     win.AC = win.AC || {};
-    AC.config = {"releaseWeekDay":"Friday","locale":"es_ES","lang":"es","brand":"sensacine","siteKey":"es","graphCountryName":"SPAIN","display_provider":"jad","asset_version":"__GIT_COMMIT__","env":"prod","assetsUrls":{"css":{"secondary":"https:\/\/assets.sensacine.com\/skin\/css\/sensacine\/secondary-styles.min.afd66eaa.css","font":"https:\/\/assets.sensacine.com\/skin\/css\/sensacine\/font.min.20998344.css"},"images":{"cgu":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/cgu.dff1166e.svg","cineRelax":"https:\/\/assets.sensacine.com\/skin\/img\/logo-cine-relax.9ddea53f.svg","etoile":"https:\/\/assets.sensacine.com\/skin\/img\/etoiles.766780d2.png","shadowNoResult":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/shadow-no-result.9662ed52.svg","logo":"https:\/\/assets.sensacine.com\/skin\/img\/logo-sensacine.7e26ec47.svg","logoDark":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/logo-main-dark.d6419a20.svg","macaron":"https:\/\/assets.sensacine.com\/skin\/img\/macaron.363298ee.png","notFound":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/not-found.dec1f46f.gif","onboarding":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/onboarding.76b67709.png","rewind2026White":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cover-logo-white.png","rewind2026Black":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cover-logo-black.png","rewindModal":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-modal-logo.png","memberCardMovie":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/member-card-movie.png","memberCardSeries":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/member-card-series.png","memberCardSeriesMovie":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/member-card-series-movie.png","seigneurDesNotes":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/seigneur-des-notes.png","twelvePercent":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/12-percent.png","flashbackContentTop":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cards-badge.png","flashbackContentBottom":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-polaroid.png","seriously":"https:\/\/assets.sensacine.com\/skin\/img\/seriously.ffccba64.gif","suggestions":"https:\/\/assets.sensacine.com\/skin\/img\/suggestions.0009180e.png","loadingError":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/loading-error.a3e9bd96.svg","yellowStar":"https:\/\/assets.sensacine.com\/skin\/img\/star-color-grading.73d34e81.svg","particlesBackground":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/fond-particules.png","flashbackCoverLogo":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cover-logo-white.png","allocineLogo":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/allocine.svg","ticketMovie":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/tickets-movie.svg","ticketSeries":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/tickets-series.svg","backgroundMovieShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-movie.png","backgroundSeriesShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-series.png","backgroundStarShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-star.png","backgroundAverageShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-average.png","backgroundViewingTimeShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-viewing-time.png","topRank":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/top-rank
+    AC.config = {"releaseWeekDay":"Friday","locale":"es_ES","lang":"es","brand":"sensacine","siteKey":"es","graphCountryName":"SPAIN","display_provider":"jad","asset_version":"__GIT_COMMIT__","env":"prod","assetsUrls":{"css":{"secondary":"https:\/\/assets.sensacine.com\/skin\/css\/sensacine\/secondary-styles.min.afd66eaa.css","font":"https:\/\/assets.sensacine.com\/skin\/css\/sensacine\/font.min.20998344.css"},"images":{"cgu":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/cgu.dff1166e.svg","cineRelax":"https:\/\/assets.sensacine.com\/skin\/img\/logo-cine-relax.9ddea53f.svg","etoile":"https:\/\/assets.sensacine.com\/skin\/img\/etoiles.766780d2.png","shadowNoResult":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/shadow-no-result.9662ed52.svg","logo":"https:\/\/assets.sensacine.com\/skin\/img\/logo-sensacine.7e26ec47.svg","logoDark":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/logo-main-dark.d6419a20.svg","macaron":"https:\/\/assets.sensacine.com\/skin\/img\/macaron.363298ee.png","notFound":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/not-found.dec1f46f.gif","onboarding":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/onboarding.76b67709.png","rewind2026White":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cover-logo-white.png","rewind2026Black":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cover-logo-black.png","rewindModal":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-modal-logo.png","memberCardMovie":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/member-card-movie.png","memberCardSeries":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/member-card-series.png","memberCardSeriesMovie":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/member-card-series-movie.png","seigneurDesNotes":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/seigneur-des-notes.png","twelvePercent":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/12-percent.png","flashbackContentTop":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cards-badge.png","flashbackContentBottom":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-polaroid.png","seriously":"https:\/\/assets.sensacine.com\/skin\/img\/seriously.ffccba64.gif","suggestions":"https:\/\/assets.sensacine.com\/skin\/img\/suggestions.0009180e.png","loadingError":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/loading-error.a3e9bd96.svg","yellowStar":"https:\/\/assets.sensacine.com\/skin\/img\/star-color-grading.73d34e81.svg","particlesBackground":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/fond-particules.png","flashbackCoverLogo":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cover-logo-white.png","allocineLogo":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/allocine.svg","ticketMovie":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/tickets-movie.svg","ticketSeries":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/tickets-series.svg","backgroundMovieShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-movie.png","backgroundSeriesShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-series.png","backgroundStarShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-star.png","backgroundAverageShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-average.png","backgroundViewingTimeShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-viewing-time.png","topRank":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/top-rank.svg","stillAvailable":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/still-available.png"}},"webedia_websites":["sensacine.com","www.academiedugout.fr","www.canalblog.com","www.over-blog.com","www.c
