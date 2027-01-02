@@ -142,7 +142,7 @@
                                                 
 
                                     <div id="header-userspace-nav" class="header-userspace-nav">
-                        <span class="ACrLy9ACrtaS5zZW5zYWNpbmUuY29tL2NvbmV4aW9uLz9yZXR1cm5Vcmw9aHR0cHM6Ly93d3cuc2Vuc2FjaW5lLmNvbS9jaW5lcy9jaW5lL0UwMTA0Lz9kYXRlJTNEMjAyNy0wMS0xNA== header-nav-userspace-upper-link header-additional-icon-link header-additional-icon-link-profil" id="header-nav-userspace-upper-link" target="_self" rel="nooponer" data-jan="{&quot;eventAction&quot;:&quot;click&quot;,&quot;eventName&quot;:&quot;internal&quot;,&quot;position_name&quot;:&quot;header_account_button&quot;}">
+                        <span class="ACrLy9ACrtaS5zZW5zYWNpbmUuY29tL2NvbmV4aW9uLz9yZXR1cm5Vcmw9aHR0cHM6Ly93d3cuc2Vuc2FjaW5lLmNvbS9jaW5lcy9jaW5lL0UwMTA0Lz9kYXRlJTNEMjAyNy0wMS0xNQ== header-nav-userspace-upper-link header-additional-icon-link header-additional-icon-link-profil" id="header-nav-userspace-upper-link" target="_self" rel="nooponer" data-jan="{&quot;eventAction&quot;:&quot;click&quot;,&quot;eventName&quot;:&quot;internal&quot;,&quot;position_name&quot;:&quot;header_account_button&quot;}">
                             <div class="header-additional-icon">
                                 <img class="avatar js-myaccount-avatar" width="24" height="24" />
                                 <i class="ui-icons icon-profil">profil</i>
@@ -448,10 +448,10 @@
     
     <section class="section loading movies-list" id="theaterpage-showtimes-index-ui"
         data-theater="{&quot;internalId&quot;:&quot;E0104&quot;,&quot;location&quot;:{&quot;city&quot;:&quot;Valencia&quot;,&quot;region&quot;:null,&quot;zip&quot;:&quot;46012&quot;},&quot;name&quot;:&quot;Autocine Star&quot;}"
-        data-theater-has-booking="false"
+        data-theater-has-booking="true"
         data-showtimes-dates="[]"
-        data-roller-dates="[&quot;2027-01-01&quot;,&quot;2027-01-02&quot;,&quot;2027-01-03&quot;,&quot;2027-01-04&quot;,&quot;2027-01-05&quot;,&quot;2027-01-06&quot;,&quot;2027-01-07&quot;,&quot;2027-01-08&quot;,&quot;2027-01-09&quot;,&quot;2027-01-10&quot;,&quot;2027-01-11&quot;,&quot;2027-01-12&quot;,&quot;2027-01-13&quot;,&quot;2027-01-14&quot;,&quot;2027-01-15&quot;,&quot;2027-01-16&quot;,&quot;2027-01-17&quot;,&quot;2027-01-18&quot;,&quot;2027-01-19&quot;,&quot;2027-01-20&quot;,&quot;2027-01-21&quot;,&quot;2027-01-22&quot;,&quot;2027-01-23&quot;,&quot;2027-01-24&quot;,&quot;2027-01-25&quot;,&quot;2027-01-26&quot;,&quot;2027-01-27&quot;,&quot;2027-01-28&quot;]"
-        data-selected-date="2027-01-01"
+        data-roller-dates="[&quot;2027-01-02&quot;,&quot;2027-01-03&quot;,&quot;2027-01-04&quot;,&quot;2027-01-05&quot;,&quot;2027-01-06&quot;,&quot;2027-01-07&quot;,&quot;2027-01-08&quot;,&quot;2027-01-09&quot;,&quot;2027-01-10&quot;,&quot;2027-01-11&quot;,&quot;2027-01-12&quot;,&quot;2027-01-13&quot;,&quot;2027-01-14&quot;,&quot;2027-01-15&quot;,&quot;2027-01-16&quot;,&quot;2027-01-17&quot;,&quot;2027-01-18&quot;,&quot;2027-01-19&quot;,&quot;2027-01-20&quot;,&quot;2027-01-21&quot;,&quot;2027-01-22&quot;,&quot;2027-01-23&quot;,&quot;2027-01-24&quot;,&quot;2027-01-25&quot;,&quot;2027-01-26&quot;,&quot;2027-01-27&quot;,&quot;2027-01-28&quot;,&quot;2027-01-29&quot;]"
+        data-selected-date="2027-01-02"
         data-current-page-number="1"
         data-showtimes-filters="[{&quot;__typename&quot;:&quot;Facets&quot;,&quot;name&quot;:&quot;showtimes.projection&quot;,&quot;values&quot;:[]},{&quot;__typename&quot;:&quot;Facets&quot;,&quot;name&quot;:&quot;showtimes.experience&quot;,&quot;values&quot;:[]},{&quot;__typename&quot;:&quot;Facets&quot;,&quot;name&quot;:&quot;showtimes.comfort&quot;,&quot;values&quot;:[]},{&quot;__typename&quot;:&quot;Facets&quot;,&quot;name&quot;:&quot;showtimes.version_detail&quot;,&quot;values&quot;:[]},{&quot;__typename&quot;:&quot;Facets&quot;,&quot;name&quot;:&quot;showtimes.picture&quot;,&quot;values&quot;:[]},{&quot;__typename&quot;:&quot;Facets&quot;,&quot;name&quot;:&quot;showtimes.sound&quot;,&quot;values&quot;:[]},{&quot;__typename&quot;:&quot;Facets&quot;,&quot;name&quot;:&quot;showtimes.service&quot;,&quot;values&quot;:[]}]"
         data-enable-persons-movie-card=true
@@ -643,7 +643,7 @@
                                                                             
                     
                 <li class="list-entity-item">
-                            <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDUwMjAwLw== top-item-link"> Los diarios de la boticaria: El Tesoro de la Difunta Dama </span>
+                            <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDE4NzE1Lw== top-item-link"> Licántropo </span>
                         </li>
 
                         
@@ -651,7 +651,7 @@
                                                                             
                     
                 <li class="list-entity-item">
-                            <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDE4NzE1Lw== top-item-link"> Licántropo </span>
+                            <span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDUwMjAwLw== top-item-link"> Los diarios de la boticaria: El Tesoro de la Difunta Dama </span>
                         </li>
 
                         
@@ -780,6 +780,47 @@
         
         <figure class="thumbnail ">
                         <div class="thumbnail-layer">
+            <div class="layer-link-holder"><span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDE1NzM5L3RyYWlsZXItMjA2NDIyMjAv layer-link">Verity. La sombra de un engaño Tráiler</span></div>
+        </div>
+        
+                <a class="thumbnail-container thumbnail-link" href="/peliculas/pelicula-1000015739/trailer-20642220/" title=""   >
+        
+        
+                    <img class="thumbnail-img img-ratio-3-4" src="https://es.web.img3.acsta.net/c_215_286/img/83/dd/83dd20e842335c1d3f44521e65a3fbe0.jpg" loading="lazy" alt="imagen de Verity. La sombra de un engaño Tráiler" width="215" height="286" />
+        
+            <span class="ico-play-wrapper">
+    <span class="icon icon-play-arrow"></span>
+</span>
+
+
+                    <span class="thumbnail-count"></span>
+        
+            
+            
+
+                </a>
+            </figure>
+
+</div>
+                                
+
+    
+    
+
+
+
+<div class="card video-card-trailer " >
+    
+        
+        
+                                                
+                    
+                    
+    
+    
+        
+        <figure class="thumbnail ">
+                        <div class="thumbnail-layer">
             <div class="layer-link-holder"><span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS02MjcyL3RyYWlsZXItMTk1MzU1NzAv layer-link">Solo en casa Tráiler </span></div>
         </div>
         
@@ -821,54 +862,13 @@
         
         <figure class="thumbnail ">
                         <div class="thumbnail-layer">
-            <div class="layer-link-holder"><span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0zOTE4Ni90cmFpbGVyLTE5MzYwMzk2Lw== layer-link">El Señor de los Anillos: Las dos torres Tráiler </span></div>
+            <div class="layer-link-holder"><span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0yOTc1Ny90cmFpbGVyLTE5NTM0OTgxLw== layer-link">Doce monos Tráiler </span></div>
         </div>
         
-                <a class="thumbnail-container thumbnail-link" href="/peliculas/pelicula-39186/trailer-19360396/" title=""   >
+                <a class="thumbnail-container thumbnail-link" href="/peliculas/pelicula-29757/trailer-19534981/" title=""   >
         
         
-                    <img class="thumbnail-img img-ratio-3-4" src="https://es.web.img3.acsta.net/c_215_286/medias/nmedia/18/89/85/69/20070008.jpg" loading="lazy" alt="imagen de El Señor de los Anillos: Las dos torres Tráiler " width="215" height="286" />
-        
-            <span class="ico-play-wrapper">
-    <span class="icon icon-play-arrow"></span>
-</span>
-
-
-                    <span class="thumbnail-count"></span>
-        
-            
-            
-
-                </a>
-            </figure>
-
-</div>
-                                
-
-    
-    
-
-
-
-<div class="card video-card-trailer " >
-    
-        
-        
-                                                
-                    
-                    
-    
-    
-        
-        <figure class="thumbnail ">
-                        <div class="thumbnail-layer">
-            <div class="layer-link-holder"><span class="ACrL3BACrlbGljdWxhcy9wZWxpY3VsYS0xMDAwMDE1NzM5L3RyYWlsZXItMjA2NDIyMjAv layer-link">Verity. La sombra de un engaño Tráiler</span></div>
-        </div>
-        
-                <a class="thumbnail-container thumbnail-link" href="/peliculas/pelicula-1000015739/trailer-20642220/" title=""   >
-        
-        
-                    <img class="thumbnail-img img-ratio-3-4" src="https://es.web.img3.acsta.net/c_215_286/img/83/dd/83dd20e842335c1d3f44521e65a3fbe0.jpg" loading="lazy" alt="imagen de Verity. La sombra de un engaño Tráiler" width="215" height="286" />
+                    <img class="thumbnail-img img-ratio-3-4" src="https://es.web.img3.acsta.net/c_215_286/medias/nmedia/18/69/04/90/20126595.jpg" loading="lazy" alt="imagen de Doce monos Tráiler " width="215" height="286" />
         
             <span class="ico-play-wrapper">
     <span class="icon icon-play-arrow"></span>
@@ -1185,7 +1185,7 @@
             var t=document.createElement("script");t.id="spcloader";t.type="text/javascript";t.async=true;t.src="https://sdk.privacy-center.org/"+e+"/loader.js?target="+document.location.hostname;t.charset="utf-8";var n=document.getElementsByTagName("script")[0];n.parentNode.insertBefore(t,n)})('7bd10a97-724f-47b3-8e9f-867f0dea61c8')})();</script>
                 
     <script type="text/javascript">
-    var dataLayerJan = {"site_route":"theater_showtimes","entity_type":"theater","theater":"E0104|autocine_star","theater_entity":"E0104|autocine_star","theater_id":"E0104","theater_name":"autocine_star","theater_city":"valencia","theater_region":"n_a","theater_zip_code":"46012","theater_type":"81007-independant","theater_is_allocine_vad":false};
+    var dataLayerJan = {"site_route":"theater_showtimes","entity_type":"theater","theater":"E0104|autocine_star","theater_entity":"E0104|autocine_star","theater_id":"E0104","theater_name":"autocine_star","theater_city":"valencia","theater_region":"n_a","theater_zip_code":"46012","theater_type":"81007-independant","theater_is_allocine_vad":true};
         window.jan=window.jan||{},jan.cmd=jan.cmd||[],jancmd=function(){jan.cmd.push(arguments)};
     </script>
 
@@ -1203,4 +1203,4 @@
     
     <script type="text/javascript">(function (win) {
     win.AC = win.AC || {};
-    AC.config = {"releaseWeekDay":"Friday","locale":"es_ES","lang":"es","brand":"sensacine","siteKey":"es","graphCountryName":"SPAIN","display_provider":"jad","asset_version":"__GIT_COMMIT__","env":"prod","assetsUrls":{"css":{"secondary":"https:\/\/assets.sensacine.com\/skin\/css\/sensacine\/secondary-styles.min.afd66eaa.css","font":"https:\/\/assets.sensacine.com\/skin\/css\/sensacine\/font.min.20998344.css"},"images":{"cgu":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/cgu.dff1166e.svg","cineRelax":"https:\/\/assets.sensacine.com\/skin\/img\/logo-cine-relax.9ddea53f.svg","etoile":"https:\/\/assets.sensacine.com\/skin\/img\/etoiles.766780d2.png","shadowNoResult":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/shadow-no-result.9662ed52.svg","logo":"https:\/\/assets.sensacine.com\/skin\/img\/logo-sensacine.7e26ec47.svg","logoDark":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/logo-main-dark.d6419a20.svg","macaron":"https:\/\/assets.sensacine.com\/skin\/img\/macaron.363298ee.png","notFound":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/not-found.dec1f46f.gif","onboarding":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/onboarding.76b67709.png","rewind2026White":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cover-logo-white.png","rewind2026Black":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cover-logo-black.png","rewindModal":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-modal-logo.png","memberCardMovie":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/member-card-movie.png","memberCardSeries":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/member-card-series.png","memberCardSeriesMovie":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/member-card-series-movie.png","seigneurDesNotes":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/seigneur-des-notes.png","twelvePercent":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/12-percent.png","flashbackContentTop":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cards-badge.png","flashbackContentBottom":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-polaroid.png","seriously":"https:\/\/assets.sensacine.com\/skin\/img\/seriously.ffccba64.gif","suggestions":"https:\/\/assets.sensacine.com\/skin\/img\/suggestions.0009180e.png","loadingError":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/loading-error.a3e9bd96.svg","yellowStar":"https:\/\/assets.sensacine.com\/skin\/img\/star-color-grading.73d34e81.svg","particlesBackground":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/fond-particules.png","flashbackCoverLogo":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cover-logo-white.png","allocineLogo":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/allocine.svg","ticketMovie":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/tickets-movie.svg","ticketSeries":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/tickets-series.svg","backgroundMovieShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-movie.png","backgroundSeriesShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-series.png","backgroundStarShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-star.png","backgroundAverageShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-average.png","backgroundViewingTimeShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-viewing-time.png","topRank":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/top-rank.svg","stillAvailable":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/still-available.png"}},"webedia_websites":["sensacine.com","www.academiedugout.fr","www.canalblog.com","www.over-blog.com","www.c
+    AC.config = {"releaseWeekDay":"Friday","locale":"es_ES","lang":"es","brand":"sensacine","siteKey":"es","graphCountryName":"SPAIN","display_provider":"jad","asset_version":"__GIT_COMMIT__","env":"prod","assetsUrls":{"css":{"secondary":"https:\/\/assets.sensacine.com\/skin\/css\/sensacine\/secondary-styles.min.afd66eaa.css","font":"https:\/\/assets.sensacine.com\/skin\/css\/sensacine\/font.min.20998344.css"},"images":{"cgu":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/cgu.dff1166e.svg","cineRelax":"https:\/\/assets.sensacine.com\/skin\/img\/logo-cine-relax.9ddea53f.svg","etoile":"https:\/\/assets.sensacine.com\/skin\/img\/etoiles.766780d2.png","shadowNoResult":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/shadow-no-result.9662ed52.svg","logo":"https:\/\/assets.sensacine.com\/skin\/img\/logo-sensacine.7e26ec47.svg","logoDark":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/logo-main-dark.d6419a20.svg","macaron":"https:\/\/assets.sensacine.com\/skin\/img\/macaron.363298ee.png","notFound":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/not-found.dec1f46f.gif","onboarding":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/onboarding.76b67709.png","rewind2026White":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cover-logo-white.png","rewind2026Black":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cover-logo-black.png","rewindModal":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-modal-logo.png","memberCardMovie":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/member-card-movie.png","memberCardSeries":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/member-card-series.png","memberCardSeriesMovie":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/member-card-series-movie.png","seigneurDesNotes":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/seigneur-des-notes.png","twelvePercent":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/12-percent.png","flashbackContentTop":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cards-badge.png","flashbackContentBottom":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-polaroid.png","seriously":"https:\/\/assets.sensacine.com\/skin\/img\/seriously.ffccba64.gif","suggestions":"https:\/\/assets.sensacine.com\/skin\/img\/suggestions.0009180e.png","loadingError":"https:\/\/assets.sensacine.com\/skin\/img\/userspace\/loading-error.a3e9bd96.svg","yellowStar":"https:\/\/assets.sensacine.com\/skin\/img\/star-color-grading.73d34e81.svg","particlesBackground":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/fond-particules.png","flashbackCoverLogo":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/flashback-cover-logo-white.png","allocineLogo":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/allocine.svg","ticketMovie":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/tickets-movie.svg","ticketSeries":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/tickets-series.svg","backgroundMovieShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-movie.png","backgroundSeriesShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-series.png","backgroundStarShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-star.png","backgroundAverageShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-average.png","backgroundViewingTimeShare":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/share-bg-viewing-time.png","topRank":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/top-rank.svg","stillAvailable":"https:\/\/assets.sensacine.com\/skin\/img\/sensacine\/flashback\/still-available.png"}},"webedia_websites":["sensacine.com","www.academiedugout.fr","www.canalblog.com","www.over-blog.com","www.confidentielles.com","www.750g.com","www.alibabuy.com","www.c
